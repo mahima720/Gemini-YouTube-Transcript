@@ -2,6 +2,9 @@
 
 An AI-powered productivity tool that fetches transcripts from YouTube videos and generates concise, bulleted summaries using Google Gemini. Save time by reading the core insights of a video in seconds without watching the whole thing.
 
+# 🔗 Live Demo
+[![Open in Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://gemini-youtube-transcript.streamlit.app/)
+
 ![UI](/images/image1.png)
 
 ## Features
